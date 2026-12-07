@@ -1,4 +1,4 @@
-const RENTALO_WHATSAPP_NUMBER = "61426760173";
+const RENTALO_WHATSAPP_NUMBER = "61404788576";
 
 const page = document.body.dataset.page;
 const messages = {
@@ -52,7 +52,7 @@ document.querySelectorAll(".vehicle-stage").forEach((carousel) => {
     label.textContent = slides[activeIndex].dataset.label;
     const primaryInquiry = document.querySelector("[data-primary-inquiry]");
     if (primaryInquiry) {
-      const contactMessage = `Hi Juan, I’m interested in ${slides[activeIndex].dataset.inquiryName}. Could you confirm the current price and availability?`;
+      const contactMessage = `Hi Rentalo, I’m interested in ${slides[activeIndex].dataset.inquiryName}. Could you confirm the current price and availability?`;
       primaryInquiry.href = `https://wa.me/${RENTALO_WHATSAPP_NUMBER}?text=${encodeURIComponent(contactMessage)}`;
     }
   };
