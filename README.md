@@ -2,7 +2,7 @@
 
 A simple, one-screen site for Rentalo: car hire in Melbourne and e-bike hire in Melbourne and Adelaide.
 
-Live: https://neozs.github.io/rentalo-website/ (GitHub Pages, published from the `main` branch).
+Live: https://rentalo.au/ (GitHub Pages, published from the `main` branch; rentalo.com.au forwards here). DNS is managed at VentraIP.
 
 ## Layout
 
